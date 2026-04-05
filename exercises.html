@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exercises | Calorie Burner</title>
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/listing.css" />
+</head>
+<body>
+  <header id="siteHeader"></header>
+  <main class="page-wrap">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker">Exercise library</p>
+        <h1>Exercise List</h1>
+        <p class="page-description">Search by name, filter by muscle group, and save your favourite workouts or add them to your personal routine.</p>
+      </div>
+    </section>
+    <section class="container">
+      <div class="toolbar three-cols">
+        <input id="exerciseSearch" type="text" placeholder="Search exercises by name..." />
+        <select id="muscleFilter"><option value="all">All muscle groups</option></select>
+        <select id="sortSelect">
+          <option value="name-asc">Name A-Z</option>
+          <option value="name-desc">Name Z-A</option>
+        </select>
+      </div>
+      <div id="exerciseLoading"></div>
+      <div id="exerciseList" class="exercise-grid"></div>
+      <div id="exerciseEmpty"></div>
+    </section>
+  </main>
+  <footer id="siteFooter"></footer>
+  <div id="toast" class="toast"></div>
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/pages/exercises.js"></script>
+</body>
+</html>

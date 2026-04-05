@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meals | Calorie Burner</title>
+  <link rel="stylesheet" href="./css/reset.css" />
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/global.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/listing.css" />
+</head>
+<body>
+  <header id="siteHeader"></header>
+  <main class="page-wrap">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-kicker">Healthy meals</p>
+        <h1>Meal Suggestions</h1>
+        <p class="page-description">Find meals by ingredients that suit healthy eating and support weight loss.</p>
+      </div>
+    </section>
+    <section class="container">
+      <div class="toolbar two-cols">
+        <input id="mealSearch" type="text" placeholder="Search by ingredient, e.g. chicken_breast or salmon..." />
+        <button id="mealSearchBtn" class="btn btn-primary">Find Mealal</button>
+      </div>
+      <div id="mealLoading"></div>
+      <div id="mealList" class="meal-grid"></div>
+      <div id="mealEmpty"></div>
+    </section>
+  </main>
+  <footer id="siteFooter"></footer>
+  <div id="toast" class="toast"></div>
+  <script type="module" src="./js/main.js"></script>
+  <script type="module" src="./js/pages/meals.js"></script>
+</body>
+</html>
